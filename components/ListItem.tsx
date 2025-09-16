@@ -24,6 +24,7 @@ export default function ListItem({ el, onDelete }) {
     </View>
   );
 }
+x;
 
 const styles = StyleSheet.create({
   contanier: {
